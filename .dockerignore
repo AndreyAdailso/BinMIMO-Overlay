@@ -1,0 +1,13 @@
+# Keep image build context light
+src/
+build/
+work/
+.github-bundle/
+github-bundle/
+
+**/__pycache__/
+**/*.pyc
+.vscode/
+
+**/binmimo-*.bin
+**/plots/

@@ -1,0 +1,22 @@
+# Repositório leve (não versionar árvore do ns-3 baixada no runtime)
+work/
+
+# Artefatos locais de build/execução
+build/
+**/build/
+**/build-container/
+
+# Saídas da simulação e gráficos
+**/binmimo-*.bin
+**/plots/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Editor / sistema
+.vscode/
+*.swp
+*.log
+core
+core.*
